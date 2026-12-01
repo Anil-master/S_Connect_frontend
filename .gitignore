@@ -39,3 +39,9 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# local env (copy of .env.example; holds your LAN IP)
+.env
+
+# tests
+coverage/
